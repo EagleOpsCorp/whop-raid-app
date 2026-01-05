@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(tree:*)",
+      "mcp__ide__getDiagnostics",
+      "Skill(frontend-design)",
+      "WebFetch(domain:storybook.whop.dev)",
+      "Bash(cat:*)",
+      "Bash(ls:*)",
+      "Bash(find:*)"
+    ]
+  }
+}
